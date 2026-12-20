@@ -18,11 +18,11 @@ body {
     --headings: #a3605e;
     --separator: rgba(163, 96, 94, .3);
     /* Missing palette variables used below */
-    --primary: #545784;
-    --primary-dark: #434569;
-    --primary-light: #7C81C8;
-    --secondary: #FF66B3;
-    --secondary-bg: #FFD1E6; /* lighter tint for dots/badges */
+    --primary: #52417f;
+    --primary-dark: #42376F;
+    --primary-light: #9676ee;
+    --secondary: #F38F91;
+    --secondary-bg: #ffcfd1; /* lighter tint for dots/badges */
 }
 
 sup {
@@ -30,14 +30,14 @@ sup {
 }
 
 .theme-primary {
-    --background: #515582;
+    --background: #52417f;
     --headings: #eed4f1;
     --text: #ffffff;
     --muted: #d9dae3;
 }
 
 .theme-dark {
-    --background: #444669;
+    --background: #42376F;
     --headings: #eed4f1;
     --text: #ffffff;
     --muted: #d9dae3;
@@ -45,10 +45,10 @@ sup {
 
 .theme-light {
     --background: #eaebf6;
-    --headings: #515582;
-    --text: #444669;
+    --headings: #52417f;
+    --text: #42376F;
     --muted: #d9dae3;
-    --separator: rgba(81, 85, 130, .3);
+    --separator: rgba(82, 65, 127, .3);
 }
 
 .theme-secondary {
@@ -447,17 +447,17 @@ h3 {
     position: absolute;
     background-image: radial-gradient(
         circle at 10px 10px,
-        rgba(81, 85, 130, 0) 0%,
-        rgba(81, 85, 130, 1) var(--drop-shadow-size)
+        rgba(82, 65, 127, 0) 0%,
+        rgba(82, 65, 127, 1) var(--drop-shadow-size)
     ),
     conic-gradient(
         from 0.25turn at 10px 10px,
         transparent 10deg,
         transparent,
         10deg,
-        #444669,
+        var(--primary-dark),
         70deg,
-        #444669,
+        var(--primary-dark),
         70deg,
         transparent
     );
@@ -708,17 +708,17 @@ h3 {
 }
 
 .sponsor-tag--bee {
-  background: #FFC105 ;
+  background: #F5BD4F ;
 }
 .sponsor-tag--bee::before {
-  background: #FFF7AE ;
+  background: #ffe52c ;
 }
 
 .sponsor-tag--week {
-  background: var(--primary-light) ;
+  background: var(--primary) ;
 }
 .sponsor-tag--week::before {
-  background: var(--primary-dark) ;
+  background: var(--primary-light) ;
 }
 
 .sponsor-tag--peb {
@@ -812,7 +812,7 @@ h3 {
 }
 
 .footer-contact-icon {
-    background: #444669;
+    background: var(--primary-dark);
     display: inline-flex;
     align-items: center;
     justify-content: center;
